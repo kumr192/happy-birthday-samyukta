@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Happy Birthday, Samyukta 🎂</title>
+<meta name="description" content="A special birthday surprise for Samyukta — with love from Dad." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,700&family=Plus+Jakarta+Sans:wght@400;600&display=swap" rel="stylesheet" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🎂%3C/text%3E%3C/svg%3E" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+<div class="balloons" aria-hidden="true">
+  <span class="balloon b1">🎈</span>
+  <span class="balloon b2">🎈</span>
+  <span class="balloon b3">🎈</span>
+  <span class="balloon b4">🎈</span>
+  <span class="balloon b5">🎈</span>
+  <span class="balloon b6">🎈</span>
+  <span class="balloon b7">🎈</span>
+</div>
+
+<div class="sparkles" aria-hidden="true"></div>
+
+<main class="page">
+
+  <section class="hero">
+    <p class="eyebrow">April 29 · A very special day</p>
+    <h1 class="title">
+      <span class="line">Happy Birthday,</span>
+      <span class="line name">Samyukta</span>
+    </h1>
+    <p class="tagline">My sunshine. My pride. My forever little star. ✨</p>
+
+    <div class="cake-wrap">
+      <div class="cake" id="cake" role="img" aria-label="A birthday cake with candles">
+        <div class="plate"></div>
+        <div class="layer layer-bottom"></div>
+        <div class="layer layer-middle"></div>
+        <div class="layer layer-top"></div>
+        <div class="drip d1"></div>
+        <div class="drip d2"></div>
+        <div class="drip d3"></div>
+        <div class="drip d4"></div>
+        <div class="drip d5"></div>
+        <div class="candle c1"><div class="flame"></div><div class="wick"></div></div>
+        <div class="candle c2"><div class="flame"></div><div class="wick"></div></div>
+        <div class="candle c3"><div class="flame"></div><div class="wick"></div></div>
+      </div>
+      <button id="blow-btn" class="blow-btn" type="button">Blow out the candles 🎂</button>
+      <p id="cake-hint" class="cake-hint">Tap the button — and make a wish.</p>
+    </div>
+  </section>
+
+  <section class="message card">
+    <h2>A note from Dad 💌</h2>
+    <p>
+      Samyukta — the day you came into our lives, the world got a little
+      brighter, a little kinder, and a whole lot more magical.
+    </p>
+    <p>
+      You are brave when things are hard, gentle when others need you, and
+      curious about everything. Watching you grow is the greatest gift I've
+      ever been given.
+    </p>
+    <p>
+      Today is <em>your</em> day. Eat the biggest slice of cake. Laugh until
+      your tummy hurts. Dance like nobody's watching (because I'll be the one
+      watching, smiling, very proud).
+    </p>
+    <p class="signoff">All my love, always — <strong>Daddy</strong> ❤️</p>
+  </section>
+
+  <section class="wishes">
+    <h2>Wishes for the year ahead</h2>
+    <div class="wish-grid">
+      <article class="wish">
+        <div class="emoji">🌟</div>
+        <h3>Shine bright</h3>
+        <p>May your light reach every corner you walk into.</p>
+      </article>
+      <article class="wish">
+        <div class="emoji">📚</div>
+        <h3>Stay curious</h3>
+        <p>Keep asking the brave, beautiful "why?" questions.</p>
+      </article>
+      <article class="wish">
+        <div class="emoji">💃</div>
+        <h3>Dance often</h3>
+        <p>Especially in the kitchen. Especially with us.</p>
+      </article>
+      <article class="wish">
+        <div class="emoji">🦋</div>
+        <h3>Be kind</h3>
+        <p>To others, to animals, and most of all to yourself.</p>
+      </article>
+      <article class="wish">
+        <div class="emoji">🌈</div>
+        <h3>Dream big</h3>
+        <p>The world is wide, and you belong everywhere in it.</p>
+      </article>
+      <article class="wish">
+        <div class="emoji">🤗</div>
+        <h3>Come home</h3>
+        <p>Wherever you go, there's a hug waiting for you here.</p>
+      </article>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>Made with 💖, for the world's best daughter.</p>
+    <button id="more-confetti" class="more-confetti" type="button">More confetti 🎉</button>
+  </footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
